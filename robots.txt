@@ -1,2 +1,3 @@
 User-agent: *
-Disallow: /
+Allow: /
+Sitemap: https://perihk.github.io/avenu96-demo/site/sitemap.xml
